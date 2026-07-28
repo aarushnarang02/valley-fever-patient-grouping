@@ -1,0 +1,36 @@
+{
+  "pipeline": "valley_fever.stratification",
+  "seed": 20260727,
+  "config": {
+    "n_patients": 900,
+    "seed": 20260727,
+    "boundary_fraction": 0.12,
+    "missing_base": 0.03,
+    "missing_access_slope": 0.19,
+    "symptom_shrinkage": 0.12,
+    "within_class_severity_sd": 0.8,
+    "symptom_syndrome_strength": 0.0,
+    "permutations": 30,
+    "bootstrap": 30,
+    "k_max": 8
+  },
+  "run_id": "91425b63d13a",
+  "started_at": "2026-07-28T05:10:57+00:00",
+  "inputs": {
+    "cohort": "426674eee4238d9d327d4199454ca523eae7204bf6e3e4e26f3001cc15508ca0",
+    "truth": "1434959dcdfbdc1df255b960293b66831d6eaa7205124e141a35c37fed1b42fd"
+  },
+  "outputs": {
+    "assignments": "471d083cc7fba96dfdd7472a53c30db7b31abb18963d3bcd63aa72be39e0f3ec"
+  },
+  "git_commit": null,
+  "git_dirty": null,
+  "python": "3.13.12",
+  "platform": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "numpy": "2.5.1",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.0"
+  }
+}

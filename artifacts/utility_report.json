@@ -1,0 +1,78 @@
+{
+  "outcome": "diagnostic_delay_days",
+  "cohort_median_delay_days": 49.4,
+  "delay_spread_across_groups_days": 73.2,
+  "stratification_adds_signal": true,
+  "groups": [
+    {
+      "class_id": 0,
+      "n": 237,
+      "share": 0.2633,
+      "median_diagnostic_delay_days": 17.2,
+      "delay_vs_cohort_days": -32.2,
+      "actionable_fraction": 0.387,
+      "modifiable_levers": [
+        "Insurance",
+        "Access to care",
+        "Housing stability"
+      ],
+      "large_enough": true
+    },
+    {
+      "class_id": 1,
+      "n": 224,
+      "share": 0.2489,
+      "median_diagnostic_delay_days": 90.4,
+      "delay_vs_cohort_days": 41.0,
+      "actionable_fraction": 0.383,
+      "modifiable_levers": [
+        "Occupational or environmental dust exposure",
+        "Insurance",
+        "Access to care"
+      ],
+      "large_enough": true
+    },
+    {
+      "class_id": 2,
+      "n": 162,
+      "share": 0.18,
+      "median_diagnostic_delay_days": 58.2,
+      "delay_vs_cohort_days": 8.8,
+      "actionable_fraction": 0.306,
+      "modifiable_levers": [
+        "Insurance",
+        "Perceived social support",
+        "Occupational or environmental dust exposure"
+      ],
+      "large_enough": true
+    },
+    {
+      "class_id": 3,
+      "n": 145,
+      "share": 0.1611,
+      "median_diagnostic_delay_days": 67.7,
+      "delay_vs_cohort_days": 18.3,
+      "actionable_fraction": 0.283,
+      "modifiable_levers": [
+        "Insurance",
+        "Access to care",
+        "Housing stability"
+      ],
+      "large_enough": true
+    },
+    {
+      "class_id": 4,
+      "n": 132,
+      "share": 0.1467,
+      "median_diagnostic_delay_days": 49.3,
+      "delay_vs_cohort_days": -0.1,
+      "actionable_fraction": 0.195,
+      "modifiable_levers": [
+        "Access to care",
+        "Insurance",
+        "Housing stability"
+      ],
+      "large_enough": true
+    }
+  ]
+}

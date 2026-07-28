@@ -1,0 +1,56 @@
+{
+  "methods": [
+    {
+      "method": "Latent class mixture (EM)",
+      "family": "model",
+      "adjusted_rand": 0.7716,
+      "handles_missing": "likelihood, ignorable given observed",
+      "soft_assignment": true
+    },
+    {
+      "method": "One-hot + standardise + k-means",
+      "family": "distance",
+      "adjusted_rand": 0.5182,
+      "handles_missing": "median/mode imputation",
+      "soft_assignment": false
+    },
+    {
+      "method": "Gower + PAM (equal weights)",
+      "family": "distance",
+      "adjusted_rand": 0.2649,
+      "handles_missing": "pairwise deletion",
+      "soft_assignment": false
+    },
+    {
+      "method": "Gower + average linkage",
+      "family": "distance",
+      "adjusted_rand": 0.2413,
+      "handles_missing": "pairwise deletion",
+      "soft_assignment": false
+    }
+  ],
+  "gower_sensitivity": [
+    {
+      "configuration": "equal weights, symmetric (headline)",
+      "adjusted_rand": 0.2649
+    },
+    {
+      "configuration": "equal weights, asymmetric binary",
+      "adjusted_rand": 0.2713
+    },
+    {
+      "configuration": "domain balanced, symmetric",
+      "adjusted_rand": 0.3621
+    },
+    {
+      "configuration": "domain balanced, asymmetric binary",
+      "adjusted_rand": 0.3812
+    }
+  ],
+  "pair_comparability": {
+    "mean_shared_weight_fraction": 0.8174026925207248,
+    "min_shared_weight_fraction": 0.2962962962962963,
+    "p05_shared_weight_fraction": 0.6296296296296297,
+    "pairs_below_half_evidence": 0.0023557038684958597
+  }
+}

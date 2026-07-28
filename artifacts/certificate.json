@@ -1,0 +1,299 @@
+{
+  "verdict": "PASS",
+  "claim": "This cohort of 900 patients separates into 5 classes that pass 4 of 4 pre-registered gates. The number of classes was chosen by BIC, not by inspection.",
+  "k": 5,
+  "n_patients": 900,
+  "class_sizes": {
+    "0": 237,
+    "1": 224,
+    "2": 162,
+    "3": 145,
+    "4": 132
+  },
+  "gates": [
+    {
+      "name": "structure",
+      "passed": true,
+      "statistic": 4.044867905879889,
+      "threshold": 0.05,
+      "detail": {
+        "bic_gain_per_patient_observed": 4.0449,
+        "bic_gain_per_patient_null_mean": -0.9324,
+        "bic_gain_per_patient_null_max": -0.8889,
+        "null_sd_units_above_mean": 221.0,
+        "n_permutations": 30,
+        "p_value": 0.0323,
+        "smallest_attainable_p": 0.0323,
+        "null_gains": [
+          -0.9483,
+          -0.9325,
+          -0.9613,
+          -0.965,
+          -0.9231,
+          -0.9231,
+          -0.9311,
+          -0.9343,
+          -0.9556,
+          -0.8889,
+          -0.9219,
+          -0.9547,
+          -0.9014,
+          -0.9477,
+          -0.9409,
+          -0.9414,
+          -0.9298,
+          -0.9198,
+          -0.9338,
+          -0.9804,
+          -0.9064,
+          -0.8976,
+          -0.8995,
+          -0.9487,
+          -0.9354,
+          -0.9144,
+          -0.9367,
+          -0.9606,
+          -0.9396,
+          -0.8995
+        ]
+      },
+      "note": "Permuting each variable independently preserves all marginals and destroys all association. A model that still fits well on permuted data is describing the marginals, not the patients."
+    },
+    {
+      "name": "stability",
+      "passed": true,
+      "statistic": 0.9214292583464079,
+      "threshold": 0.6,
+      "detail": {
+        "mean_ari": 0.9214,
+        "sd_ari": 0.0161,
+        "p05_ari": 0.8917,
+        "p95_ari": 0.9417,
+        "min_ari": 0.883,
+        "n_bootstrap": 30
+      },
+      "note": "Bootstrap models score the original patients, so agreement measures movement of the structure rather than relabelling between runs."
+    },
+    {
+      "name": "usability",
+      "passed": true,
+      "statistic": 0.9466666666666667,
+      "threshold": 0.7,
+      "detail": {
+        "smallest_class_fraction": 0.1467,
+        "min_class_fraction_required": 0.05,
+        "confidently_assigned_fraction": 0.9467,
+        "posterior_threshold": 0.7,
+        "entropy_r2": 0.9179,
+        "class_sizes": {
+          "0": 237,
+          "1": 224,
+          "2": 162,
+          "3": 145,
+          "4": 132
+        }
+      },
+      "note": "A statistically real grouping that assigns most patients ambiguously cannot be used to target an intervention, so this is a separate gate rather than part of the structure test."
+    },
+    {
+      "name": "assumptions",
+      "passed": true,
+      "statistic": 2.79,
+      "threshold": 4.0,
+      "detail": {
+        "top_bivariate_residuals": [
+          {
+            "var_a": "sx_headache",
+            "var_b": "sx_myalgia",
+            "observed": 0.2507,
+            "expected": 0.2088,
+            "z": 2.79
+          },
+          {
+            "var_a": "sx_fever",
+            "var_b": "sx_myalgia",
+            "observed": 0.3537,
+            "expected": 0.3075,
+            "z": 2.72
+          },
+          {
+            "var_a": "sx_night_sweats",
+            "var_b": "sx_myalgia",
+            "observed": 0.3201,
+            "expected": 0.2763,
+            "z": 2.64
+          },
+          {
+            "var_a": "sx_chest_pain",
+            "var_b": "sx_dyspnea",
+            "observed": 0.2427,
+            "expected": 0.2048,
+            "z": 2.57
+          },
+          {
+            "var_a": "sx_night_sweats",
+            "var_b": "sx_dyspnea",
+            "observed": 0.3004,
+            "expected": 0.2602,
+            "z": 2.49
+          },
+          {
+            "var_a": "sx_dyspnea",
+            "var_b": "sx_myalgia",
+            "observed": 0.3102,
+            "expected": 0.2718,
+            "z": 2.34
+          },
+          {
+            "var_a": "sx_dyspnea",
+            "var_b": "sx_arthralgia",
+            "observed": 0.2414,
+            "expected": 0.2079,
+            "z": 2.23
+          },
+          {
+            "var_a": "sx_chest_pain",
+            "var_b": "sx_headache",
+            "observed": 0.1919,
+            "expected": 0.1625,
+            "z": 2.17
+          },
+          {
+            "var_a": "sx_headache",
+            "var_b": "sx_arthralgia",
+            "observed": 0.1925,
+            "expected": 0.1627,
+            "z": 2.17
+          },
+          {
+            "var_a": "sx_chest_pain",
+            "var_b": "immunocompromised",
+            "observed": 0.0602,
+            "expected": 0.0812,
+            "z": -2.08
+          }
+        ]
+      },
+      "note": "Large bivariate residuals mean within-class correlation the model cannot represent; the usual symptom is spurious extra classes."
+    }
+  ],
+  "model_selection": [
+    {
+      "k": 2,
+      "loglik": -22376.891479337377,
+      "bic": 45400.01046119056,
+      "aic": 44943.782958674754,
+      "n_params": 95,
+      "entropy_r2": 0.964115993497378,
+      "smallest_class": 244,
+      "converged": true
+    },
+    {
+      "k": 3,
+      "loglik": -21550.705355402963,
+      "bic": 44074.1531619613,
+      "aic": 43387.410710805925,
+      "n_params": 143,
+      "entropy_r2": 0.9584801946299434,
+      "smallest_class": 235,
+      "converged": true
+    },
+    {
+      "k": 4,
+      "loglik": -21308.79114857238,
+      "bic": 43916.83969693971,
+      "aic": 42999.58229714476,
+      "n_params": 191,
+      "entropy_r2": 0.9332408088078076,
+      "smallest_class": 142,
+      "converged": true
+    },
+    {
+      "k": 5,
+      "loglik": -21113.296617600594,
+      "bic": 43852.3655836357,
+      "aic": 42704.59323520119,
+      "n_params": 239,
+      "entropy_r2": 0.9179804934364643,
+      "smallest_class": 132,
+      "converged": true
+    },
+    {
+      "k": 6,
+      "loglik": -21038.154933227444,
+      "bic": 44028.59716352897,
+      "aic": 42650.30986645489,
+      "n_params": 287,
+      "entropy_r2": 0.8970675457938684,
+      "smallest_class": 88,
+      "converged": true
+    },
+    {
+      "k": 7,
+      "loglik": -20984.104622855164,
+      "bic": 44247.011491423975,
+      "aic": 42638.20924571033,
+      "n_params": 335,
+      "entropy_r2": 0.8909810234392515,
+      "smallest_class": 58,
+      "converged": true
+    },
+    {
+      "k": 8,
+      "loglik": -20915.269606314196,
+      "bic": 44435.856406981606,
+      "aic": 42596.53921262839,
+      "n_params": 383,
+      "entropy_r2": 0.8935486325530007,
+      "smallest_class": 16,
+      "converged": true
+    }
+  ],
+  "recovery": {
+    "adjusted_rand": 0.77162105152259,
+    "n_true_classes": 5,
+    "adjusted_rand_excluding_boundary": 0.904201795101006,
+    "mean_posterior_boundary": 0.8817742225372948,
+    "mean_posterior_clean": 0.9588718431733306
+  },
+  "falsification": [
+    "If the same model fitted on cohorts with every variable independently permuted had achieved a comparable BIC gain, the structure gate would have failed and no grouping would be reported.",
+    "If bootstrap refits had disagreed with the reference labelling (mean adjusted Rand below 0.6), the stability gate would have failed.",
+    "If any class had fallen below 5 percent of the cohort, or fewer than 70 percent of patients had been assigned at posterior 0.7 or above, the usability gate would have failed.",
+    "If bivariate residuals had exceeded |z| = 4, the conditional independence assumption would have been rejected and the class count treated as inflated."
+  ],
+  "provenance": {
+    "pipeline": "valley_fever.stratification",
+    "seed": 20260727,
+    "config": {
+      "n_patients": 900,
+      "seed": 20260727,
+      "boundary_fraction": 0.12,
+      "missing_base": 0.03,
+      "missing_access_slope": 0.19,
+      "symptom_shrinkage": 0.12,
+      "within_class_severity_sd": 0.8,
+      "symptom_syndrome_strength": 0.0,
+      "permutations": 30,
+      "bootstrap": 30,
+      "k_max": 8
+    },
+    "run_id": "91425b63d13a",
+    "started_at": "2026-07-28T05:10:57+00:00",
+    "inputs": {
+      "cohort": "426674eee4238d9d327d4199454ca523eae7204bf6e3e4e26f3001cc15508ca0",
+      "truth": "1434959dcdfbdc1df255b960293b66831d6eaa7205124e141a35c37fed1b42fd"
+    },
+    "outputs": {},
+    "git_commit": null,
+    "git_dirty": null,
+    "python": "3.13.12",
+    "platform": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+    "packages": {
+      "numpy": "2.5.1",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.0",
+      "scipy": "1.18.0"
+    }
+  }
+}

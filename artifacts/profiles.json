@@ -1,0 +1,1527 @@
+[
+  {
+    "class_id": 0,
+    "n": 237,
+    "share": 0.2633,
+    "mean_posterior": 0.9756,
+    "exemplar_id": "VF00454",
+    "summary": "Distinguished by days from first presentation to diagnosis lower (17.2 vs 66.7); symptom duration at presentation (weeks) lower (5.2 vs 11.4); encounters before diagnosis lower (1.0 vs 3.0); ineffective antibacterial courses lower (0.0 vs 1.0).",
+    "distinguishing": [
+      {
+        "variable": "diagnostic_delay_days",
+        "label": "Days from first presentation to diagnosis",
+        "domain": "care_pathway",
+        "effect": -1.236,
+        "this_group": "17.2",
+        "rest_of_cohort": "66.7"
+      },
+      {
+        "variable": "symptom_duration_weeks",
+        "label": "Symptom duration at presentation (weeks)",
+        "domain": "clinical",
+        "effect": -1.137,
+        "this_group": "5.2",
+        "rest_of_cohort": "11.4"
+      },
+      {
+        "variable": "prior_visits_before_dx",
+        "label": "Encounters before diagnosis",
+        "domain": "care_pathway",
+        "effect": -0.978,
+        "this_group": "1.0",
+        "rest_of_cohort": "3.0"
+      },
+      {
+        "variable": "prior_antibiotic_courses",
+        "label": "Ineffective antibacterial courses",
+        "domain": "care_pathway",
+        "effect": -0.68,
+        "this_group": "0.0",
+        "rest_of_cohort": "1.0"
+      },
+      {
+        "variable": "insurance",
+        "label": "Insurance",
+        "domain": "sdoh",
+        "effect": 0.626,
+        "this_group": "commercial 80%",
+        "rest_of_cohort": "commercial 17%"
+      },
+      {
+        "variable": "access_to_care",
+        "label": "Access to care",
+        "domain": "sdoh",
+        "effect": 0.553,
+        "this_group": "established_primary 72%",
+        "rest_of_cohort": "established_primary 17%"
+      }
+    ],
+    "all_effects": {
+      "Days from first presentation to diagnosis": -1.236,
+      "Symptom duration at presentation (weeks)": -1.137,
+      "Encounters before diagnosis": -0.978,
+      "Ineffective antibacterial courses": -0.68,
+      "Insurance": 0.626,
+      "Access to care": 0.553,
+      "Employment": 0.547,
+      "Housing stability": 0.378,
+      "Highest education completed": -0.355,
+      "Transportation barrier to care": -0.308,
+      "Perceived social support": -0.301,
+      "Emergency department is usual source of care": -0.277,
+      "Shortness of breath": -0.265,
+      "Unintentional weight loss": -0.26,
+      "Muscle pain": -0.226,
+      "Occupational or environmental dust exposure": -0.219,
+      "Age (years)": -0.202,
+      "Night sweats": -0.188,
+      "Cough": -0.168,
+      "Immunocompromised": -0.156,
+      "Fatigue": -0.144,
+      "Diabetes mellitus": -0.13,
+      "Joint pain": -0.127,
+      "Erythema nodosum": 0.117,
+      "Fever": -0.095,
+      "Pleuritic chest pain": -0.079,
+      "Headache": -0.025
+    },
+    "all_rows": [
+      {
+        "variable": "diagnostic_delay_days",
+        "label": "Days from first presentation to diagnosis",
+        "domain": "care_pathway",
+        "effect": -1.236,
+        "this_group": "17.2",
+        "rest_of_cohort": "66.7"
+      },
+      {
+        "variable": "symptom_duration_weeks",
+        "label": "Symptom duration at presentation (weeks)",
+        "domain": "clinical",
+        "effect": -1.137,
+        "this_group": "5.2",
+        "rest_of_cohort": "11.4"
+      },
+      {
+        "variable": "prior_visits_before_dx",
+        "label": "Encounters before diagnosis",
+        "domain": "care_pathway",
+        "effect": -0.978,
+        "this_group": "1.0",
+        "rest_of_cohort": "3.0"
+      },
+      {
+        "variable": "prior_antibiotic_courses",
+        "label": "Ineffective antibacterial courses",
+        "domain": "care_pathway",
+        "effect": -0.68,
+        "this_group": "0.0",
+        "rest_of_cohort": "1.0"
+      },
+      {
+        "variable": "insurance",
+        "label": "Insurance",
+        "domain": "sdoh",
+        "effect": 0.626,
+        "this_group": "commercial 80%",
+        "rest_of_cohort": "commercial 17%"
+      },
+      {
+        "variable": "access_to_care",
+        "label": "Access to care",
+        "domain": "sdoh",
+        "effect": 0.553,
+        "this_group": "established_primary 72%",
+        "rest_of_cohort": "established_primary 17%"
+      },
+      {
+        "variable": "employment_status",
+        "label": "Employment",
+        "domain": "sdoh",
+        "effect": 0.547,
+        "this_group": "professional 59%",
+        "rest_of_cohort": "professional 4%"
+      },
+      {
+        "variable": "housing_stability",
+        "label": "Housing stability",
+        "domain": "sdoh",
+        "effect": 0.378,
+        "this_group": "owned 53%",
+        "rest_of_cohort": "owned 16%"
+      },
+      {
+        "variable": "education",
+        "label": "Highest education completed",
+        "domain": "sdoh",
+        "effect": -0.355,
+        "this_group": "hs_or_ged 0%",
+        "rest_of_cohort": "hs_or_ged 36%"
+      },
+      {
+        "variable": "transportation_barrier",
+        "label": "Transportation barrier to care",
+        "domain": "sdoh",
+        "effect": -0.308,
+        "this_group": "11%",
+        "rest_of_cohort": "41%"
+      },
+      {
+        "variable": "social_support",
+        "label": "Perceived social support",
+        "domain": "sdoh",
+        "effect": -0.301,
+        "this_group": "minimal 3%",
+        "rest_of_cohort": "minimal 33%"
+      },
+      {
+        "variable": "ed_as_usual_source",
+        "label": "Emergency department is usual source of care",
+        "domain": "care_pathway",
+        "effect": -0.277,
+        "this_group": "8%",
+        "rest_of_cohort": "36%"
+      },
+      {
+        "variable": "sx_dyspnea",
+        "label": "Shortness of breath",
+        "domain": "symptom",
+        "effect": -0.265,
+        "this_group": "30%",
+        "rest_of_cohort": "56%"
+      },
+      {
+        "variable": "sx_weight_loss",
+        "label": "Unintentional weight loss",
+        "domain": "symptom",
+        "effect": -0.26,
+        "this_group": "21%",
+        "rest_of_cohort": "47%"
+      },
+      {
+        "variable": "sx_myalgia",
+        "label": "Muscle pain",
+        "domain": "symptom",
+        "effect": -0.226,
+        "this_group": "36%",
+        "rest_of_cohort": "59%"
+      },
+      {
+        "variable": "occupational_dust_exposure",
+        "label": "Occupational or environmental dust exposure",
+        "domain": "sdoh",
+        "effect": -0.219,
+        "this_group": "20%",
+        "rest_of_cohort": "42%"
+      },
+      {
+        "variable": "age",
+        "label": "Age (years)",
+        "domain": "clinical",
+        "effect": -0.202,
+        "this_group": "45.3",
+        "rest_of_cohort": "45.5"
+      },
+      {
+        "variable": "sx_night_sweats",
+        "label": "Night sweats",
+        "domain": "symptom",
+        "effect": -0.188,
+        "this_group": "36%",
+        "rest_of_cohort": "55%"
+      },
+      {
+        "variable": "sx_cough",
+        "label": "Cough",
+        "domain": "symptom",
+        "effect": -0.168,
+        "this_group": "59%",
+        "rest_of_cohort": "76%"
+      },
+      {
+        "variable": "immunocompromised",
+        "label": "Immunocompromised",
+        "domain": "clinical",
+        "effect": -0.156,
+        "this_group": "7%",
+        "rest_of_cohort": "22%"
+      },
+      {
+        "variable": "sx_fatigue",
+        "label": "Fatigue",
+        "domain": "symptom",
+        "effect": -0.144,
+        "this_group": "68%",
+        "rest_of_cohort": "83%"
+      },
+      {
+        "variable": "diabetes",
+        "label": "Diabetes mellitus",
+        "domain": "clinical",
+        "effect": -0.13,
+        "this_group": "11%",
+        "rest_of_cohort": "24%"
+      },
+      {
+        "variable": "sx_arthralgia",
+        "label": "Joint pain",
+        "domain": "symptom",
+        "effect": -0.127,
+        "this_group": "31%",
+        "rest_of_cohort": "44%"
+      },
+      {
+        "variable": "sx_erythema_nodosum",
+        "label": "Erythema nodosum",
+        "domain": "symptom",
+        "effect": 0.117,
+        "this_group": "22%",
+        "rest_of_cohort": "10%"
+      },
+      {
+        "variable": "sx_fever",
+        "label": "Fever",
+        "domain": "symptom",
+        "effect": -0.095,
+        "this_group": "50%",
+        "rest_of_cohort": "59%"
+      },
+      {
+        "variable": "sx_chest_pain",
+        "label": "Pleuritic chest pain",
+        "domain": "symptom",
+        "effect": -0.079,
+        "this_group": "35%",
+        "rest_of_cohort": "43%"
+      },
+      {
+        "variable": "sx_headache",
+        "label": "Headache",
+        "domain": "symptom",
+        "effect": -0.025,
+        "this_group": "37%",
+        "rest_of_cohort": "39%"
+      }
+    ]
+  },
+  {
+    "class_id": 1,
+    "n": 224,
+    "share": 0.2489,
+    "mean_posterior": 0.9483,
+    "exemplar_id": "VF00639",
+    "summary": "Distinguished by ineffective antibacterial courses higher (2.0 vs 1.0); encounters before diagnosis higher (4.0 vs 2.0); days from first presentation to diagnosis higher (90.4 vs 35.7); age (years) lower (38.1 vs 49.7).",
+    "distinguishing": [
+      {
+        "variable": "prior_antibiotic_courses",
+        "label": "Ineffective antibacterial courses",
+        "domain": "care_pathway",
+        "effect": 0.891,
+        "this_group": "2.0",
+        "rest_of_cohort": "1.0"
+      },
+      {
+        "variable": "prior_visits_before_dx",
+        "label": "Encounters before diagnosis",
+        "domain": "care_pathway",
+        "effect": 0.813,
+        "this_group": "4.0",
+        "rest_of_cohort": "2.0"
+      },
+      {
+        "variable": "diagnostic_delay_days",
+        "label": "Days from first presentation to diagnosis",
+        "domain": "care_pathway",
+        "effect": 0.764,
+        "this_group": "90.4",
+        "rest_of_cohort": "35.7"
+      },
+      {
+        "variable": "age",
+        "label": "Age (years)",
+        "domain": "clinical",
+        "effect": -0.732,
+        "this_group": "38.1",
+        "rest_of_cohort": "49.7"
+      },
+      {
+        "variable": "employment_status",
+        "label": "Employment",
+        "domain": "sdoh",
+        "effect": 0.719,
+        "this_group": "outdoor_manual 75%",
+        "rest_of_cohort": "outdoor_manual 3%"
+      },
+      {
+        "variable": "symptom_duration_weeks",
+        "label": "Symptom duration at presentation (weeks)",
+        "domain": "clinical",
+        "effect": 0.639,
+        "this_group": "13.9",
+        "rest_of_cohort": "7.7"
+      }
+    ],
+    "all_effects": {
+      "Ineffective antibacterial courses": 0.891,
+      "Encounters before diagnosis": 0.813,
+      "Days from first presentation to diagnosis": 0.764,
+      "Age (years)": -0.732,
+      "Employment": 0.719,
+      "Symptom duration at presentation (weeks)": 0.639,
+      "Occupational or environmental dust exposure": 0.614,
+      "Insurance": 0.399,
+      "Access to care": -0.389,
+      "Housing stability": 0.322,
+      "Emergency department is usual source of care": 0.314,
+      "Highest education completed": 0.285,
+      "Pleuritic chest pain": 0.198,
+      "Unintentional weight loss": 0.165,
+      "Immunocompromised": -0.149,
+      "Transportation barrier to care": 0.143,
+      "Muscle pain": 0.138,
+      "Night sweats": 0.135,
+      "Fever": 0.102,
+      "Cough": 0.1,
+      "Shortness of breath": 0.098,
+      "Perceived social support": 0.089,
+      "Diabetes mellitus": -0.059,
+      "Fatigue": 0.056,
+      "Erythema nodosum": -0.035,
+      "Joint pain": 0.033,
+      "Headache": -0.018
+    },
+    "all_rows": [
+      {
+        "variable": "prior_antibiotic_courses",
+        "label": "Ineffective antibacterial courses",
+        "domain": "care_pathway",
+        "effect": 0.891,
+        "this_group": "2.0",
+        "rest_of_cohort": "1.0"
+      },
+      {
+        "variable": "prior_visits_before_dx",
+        "label": "Encounters before diagnosis",
+        "domain": "care_pathway",
+        "effect": 0.813,
+        "this_group": "4.0",
+        "rest_of_cohort": "2.0"
+      },
+      {
+        "variable": "diagnostic_delay_days",
+        "label": "Days from first presentation to diagnosis",
+        "domain": "care_pathway",
+        "effect": 0.764,
+        "this_group": "90.4",
+        "rest_of_cohort": "35.7"
+      },
+      {
+        "variable": "age",
+        "label": "Age (years)",
+        "domain": "clinical",
+        "effect": -0.732,
+        "this_group": "38.1",
+        "rest_of_cohort": "49.7"
+      },
+      {
+        "variable": "employment_status",
+        "label": "Employment",
+        "domain": "sdoh",
+        "effect": 0.719,
+        "this_group": "outdoor_manual 75%",
+        "rest_of_cohort": "outdoor_manual 3%"
+      },
+      {
+        "variable": "symptom_duration_weeks",
+        "label": "Symptom duration at presentation (weeks)",
+        "domain": "clinical",
+        "effect": 0.639,
+        "this_group": "13.9",
+        "rest_of_cohort": "7.7"
+      },
+      {
+        "variable": "occupational_dust_exposure",
+        "label": "Occupational or environmental dust exposure",
+        "domain": "sdoh",
+        "effect": 0.614,
+        "this_group": "84%",
+        "rest_of_cohort": "22%"
+      },
+      {
+        "variable": "insurance",
+        "label": "Insurance",
+        "domain": "sdoh",
+        "effect": 0.399,
+        "this_group": "uninsured 54%",
+        "rest_of_cohort": "uninsured 14%"
+      },
+      {
+        "variable": "access_to_care",
+        "label": "Access to care",
+        "domain": "sdoh",
+        "effect": -0.389,
+        "this_group": "established_primary 2%",
+        "rest_of_cohort": "established_primary 41%"
+      },
+      {
+        "variable": "housing_stability",
+        "label": "Housing stability",
+        "domain": "sdoh",
+        "effect": 0.322,
+        "this_group": "temporary 43%",
+        "rest_of_cohort": "temporary 10%"
+      },
+      {
+        "variable": "ed_as_usual_source",
+        "label": "Emergency department is usual source of care",
+        "domain": "care_pathway",
+        "effect": 0.314,
+        "this_group": "52%",
+        "rest_of_cohort": "21%"
+      },
+      {
+        "variable": "education",
+        "label": "Highest education completed",
+        "domain": "sdoh",
+        "effect": 0.285,
+        "this_group": "less_than_hs 32%",
+        "rest_of_cohort": "less_than_hs 4%"
+      },
+      {
+        "variable": "sx_chest_pain",
+        "label": "Pleuritic chest pain",
+        "domain": "symptom",
+        "effect": 0.198,
+        "this_group": "56%",
+        "rest_of_cohort": "36%"
+      },
+      {
+        "variable": "sx_weight_loss",
+        "label": "Unintentional weight loss",
+        "domain": "symptom",
+        "effect": 0.165,
+        "this_group": "52%",
+        "rest_of_cohort": "36%"
+      },
+      {
+        "variable": "immunocompromised",
+        "label": "Immunocompromised",
+        "domain": "clinical",
+        "effect": -0.149,
+        "this_group": "6%",
+        "rest_of_cohort": "21%"
+      },
+      {
+        "variable": "transportation_barrier",
+        "label": "Transportation barrier to care",
+        "domain": "sdoh",
+        "effect": 0.143,
+        "this_group": "44%",
+        "rest_of_cohort": "30%"
+      },
+      {
+        "variable": "sx_myalgia",
+        "label": "Muscle pain",
+        "domain": "symptom",
+        "effect": 0.138,
+        "this_group": "63%",
+        "rest_of_cohort": "49%"
+      },
+      {
+        "variable": "sx_night_sweats",
+        "label": "Night sweats",
+        "domain": "symptom",
+        "effect": 0.135,
+        "this_group": "60%",
+        "rest_of_cohort": "47%"
+      },
+      {
+        "variable": "sx_fever",
+        "label": "Fever",
+        "domain": "symptom",
+        "effect": 0.102,
+        "this_group": "64%",
+        "rest_of_cohort": "54%"
+      },
+      {
+        "variable": "sx_cough",
+        "label": "Cough",
+        "domain": "symptom",
+        "effect": 0.1,
+        "this_group": "79%",
+        "rest_of_cohort": "69%"
+      },
+      {
+        "variable": "sx_dyspnea",
+        "label": "Shortness of breath",
+        "domain": "symptom",
+        "effect": 0.098,
+        "this_group": "56%",
+        "rest_of_cohort": "46%"
+      },
+      {
+        "variable": "social_support",
+        "label": "Perceived social support",
+        "domain": "sdoh",
+        "effect": 0.089,
+        "this_group": "moderate 33%",
+        "rest_of_cohort": "moderate 24%"
+      },
+      {
+        "variable": "diabetes",
+        "label": "Diabetes mellitus",
+        "domain": "clinical",
+        "effect": -0.059,
+        "this_group": "16%",
+        "rest_of_cohort": "22%"
+      },
+      {
+        "variable": "sx_fatigue",
+        "label": "Fatigue",
+        "domain": "symptom",
+        "effect": 0.056,
+        "this_group": "83%",
+        "rest_of_cohort": "77%"
+      },
+      {
+        "variable": "sx_erythema_nodosum",
+        "label": "Erythema nodosum",
+        "domain": "symptom",
+        "effect": -0.035,
+        "this_group": "11%",
+        "rest_of_cohort": "14%"
+      },
+      {
+        "variable": "sx_arthralgia",
+        "label": "Joint pain",
+        "domain": "symptom",
+        "effect": 0.033,
+        "this_group": "43%",
+        "rest_of_cohort": "39%"
+      },
+      {
+        "variable": "sx_headache",
+        "label": "Headache",
+        "domain": "symptom",
+        "effect": -0.018,
+        "this_group": "37%",
+        "rest_of_cohort": "39%"
+      }
+    ]
+  },
+  {
+    "class_id": 2,
+    "n": 162,
+    "share": 0.18,
+    "mean_posterior": 0.9491,
+    "exemplar_id": "VF00703",
+    "summary": "Distinguished by age (years) higher (71.1 vs 40.3); insurance higher (medicare 85% vs medicare 12%); employment higher (retired 80% vs retired 11%); perceived social support higher (minimal 48% vs minimal 19%).",
+    "distinguishing": [
+      {
+        "variable": "age",
+        "label": "Age (years)",
+        "domain": "clinical",
+        "effect": 2.216,
+        "this_group": "71.1",
+        "rest_of_cohort": "40.3"
+      },
+      {
+        "variable": "insurance",
+        "label": "Insurance",
+        "domain": "sdoh",
+        "effect": 0.724,
+        "this_group": "medicare 85%",
+        "rest_of_cohort": "medicare 12%"
+      },
+      {
+        "variable": "employment_status",
+        "label": "Employment",
+        "domain": "sdoh",
+        "effect": 0.682,
+        "this_group": "retired 80%",
+        "rest_of_cohort": "retired 11%"
+      },
+      {
+        "variable": "social_support",
+        "label": "Perceived social support",
+        "domain": "sdoh",
+        "effect": 0.282,
+        "this_group": "minimal 48%",
+        "rest_of_cohort": "minimal 19%"
+      },
+      {
+        "variable": "occupational_dust_exposure",
+        "label": "Occupational or environmental dust exposure",
+        "domain": "sdoh",
+        "effect": -0.278,
+        "this_group": "14%",
+        "rest_of_cohort": "41%"
+      },
+      {
+        "variable": "transportation_barrier",
+        "label": "Transportation barrier to care",
+        "domain": "sdoh",
+        "effect": 0.249,
+        "this_group": "53%",
+        "rest_of_cohort": "28%"
+      }
+    ],
+    "all_effects": {
+      "Age (years)": 2.216,
+      "Insurance": 0.724,
+      "Employment": 0.682,
+      "Perceived social support": 0.282,
+      "Occupational or environmental dust exposure": -0.278,
+      "Transportation barrier to care": 0.249,
+      "Housing stability": -0.195,
+      "Fever": -0.182,
+      "Access to care": 0.171,
+      "Highest education completed": 0.167,
+      "Pleuritic chest pain": -0.165,
+      "Diabetes mellitus": 0.159,
+      "Night sweats": -0.153,
+      "Immunocompromised": -0.123,
+      "Days from first presentation to diagnosis": 0.096,
+      "Fatigue": 0.093,
+      "Shortness of breath": 0.092,
+      "Headache": -0.074,
+      "Symptom duration at presentation (weeks)": -0.058,
+      "Erythema nodosum": -0.056,
+      "Ineffective antibacterial courses": 0.054,
+      "Unintentional weight loss": 0.052,
+      "Joint pain": -0.046,
+      "Cough": -0.045,
+      "Encounters before diagnosis": 0.035,
+      "Emergency department is usual source of care": -0.032,
+      "Muscle pain": -0.02
+    },
+    "all_rows": [
+      {
+        "variable": "age",
+        "label": "Age (years)",
+        "domain": "clinical",
+        "effect": 2.216,
+        "this_group": "71.1",
+        "rest_of_cohort": "40.3"
+      },
+      {
+        "variable": "insurance",
+        "label": "Insurance",
+        "domain": "sdoh",
+        "effect": 0.724,
+        "this_group": "medicare 85%",
+        "rest_of_cohort": "medicare 12%"
+      },
+      {
+        "variable": "employment_status",
+        "label": "Employment",
+        "domain": "sdoh",
+        "effect": 0.682,
+        "this_group": "retired 80%",
+        "rest_of_cohort": "retired 11%"
+      },
+      {
+        "variable": "social_support",
+        "label": "Perceived social support",
+        "domain": "sdoh",
+        "effect": 0.282,
+        "this_group": "minimal 48%",
+        "rest_of_cohort": "minimal 19%"
+      },
+      {
+        "variable": "occupational_dust_exposure",
+        "label": "Occupational or environmental dust exposure",
+        "domain": "sdoh",
+        "effect": -0.278,
+        "this_group": "14%",
+        "rest_of_cohort": "41%"
+      },
+      {
+        "variable": "transportation_barrier",
+        "label": "Transportation barrier to care",
+        "domain": "sdoh",
+        "effect": 0.249,
+        "this_group": "53%",
+        "rest_of_cohort": "28%"
+      },
+      {
+        "variable": "housing_stability",
+        "label": "Housing stability",
+        "domain": "sdoh",
+        "effect": -0.195,
+        "this_group": "temporary 2%",
+        "rest_of_cohort": "temporary 22%"
+      },
+      {
+        "variable": "sx_fever",
+        "label": "Fever",
+        "domain": "symptom",
+        "effect": -0.182,
+        "this_group": "42%",
+        "rest_of_cohort": "60%"
+      },
+      {
+        "variable": "access_to_care",
+        "label": "Access to care",
+        "domain": "sdoh",
+        "effect": 0.171,
+        "this_group": "intermittent 43%",
+        "rest_of_cohort": "intermittent 26%"
+      },
+      {
+        "variable": "education",
+        "label": "Highest education completed",
+        "domain": "sdoh",
+        "effect": 0.167,
+        "this_group": "hs_or_ged 39%",
+        "rest_of_cohort": "hs_or_ged 23%"
+      },
+      {
+        "variable": "sx_chest_pain",
+        "label": "Pleuritic chest pain",
+        "domain": "symptom",
+        "effect": -0.165,
+        "this_group": "28%",
+        "rest_of_cohort": "44%"
+      },
+      {
+        "variable": "diabetes",
+        "label": "Diabetes mellitus",
+        "domain": "clinical",
+        "effect": 0.159,
+        "this_group": "34%",
+        "rest_of_cohort": "18%"
+      },
+      {
+        "variable": "sx_night_sweats",
+        "label": "Night sweats",
+        "domain": "symptom",
+        "effect": -0.153,
+        "this_group": "37%",
+        "rest_of_cohort": "52%"
+      },
+      {
+        "variable": "immunocompromised",
+        "label": "Immunocompromised",
+        "domain": "clinical",
+        "effect": -0.123,
+        "this_group": "8%",
+        "rest_of_cohort": "20%"
+      },
+      {
+        "variable": "diagnostic_delay_days",
+        "label": "Days from first presentation to diagnosis",
+        "domain": "care_pathway",
+        "effect": 0.096,
+        "this_group": "58.2",
+        "rest_of_cohort": "47.0"
+      },
+      {
+        "variable": "sx_fatigue",
+        "label": "Fatigue",
+        "domain": "symptom",
+        "effect": 0.093,
+        "this_group": "86%",
+        "rest_of_cohort": "77%"
+      },
+      {
+        "variable": "sx_dyspnea",
+        "label": "Shortness of breath",
+        "domain": "symptom",
+        "effect": 0.092,
+        "this_group": "56%",
+        "rest_of_cohort": "47%"
+      },
+      {
+        "variable": "sx_headache",
+        "label": "Headache",
+        "domain": "symptom",
+        "effect": -0.074,
+        "this_group": "32%",
+        "rest_of_cohort": "40%"
+      },
+      {
+        "variable": "symptom_duration_weeks",
+        "label": "Symptom duration at presentation (weeks)",
+        "domain": "clinical",
+        "effect": -0.058,
+        "this_group": "8.3",
+        "rest_of_cohort": "9.0"
+      },
+      {
+        "variable": "sx_erythema_nodosum",
+        "label": "Erythema nodosum",
+        "domain": "symptom",
+        "effect": -0.056,
+        "this_group": "9%",
+        "rest_of_cohort": "14%"
+      },
+      {
+        "variable": "prior_antibiotic_courses",
+        "label": "Ineffective antibacterial courses",
+        "domain": "care_pathway",
+        "effect": 0.054,
+        "this_group": "1.0",
+        "rest_of_cohort": "1.0"
+      },
+      {
+        "variable": "sx_weight_loss",
+        "label": "Unintentional weight loss",
+        "domain": "symptom",
+        "effect": 0.052,
+        "this_group": "44%",
+        "rest_of_cohort": "39%"
+      },
+      {
+        "variable": "sx_arthralgia",
+        "label": "Joint pain",
+        "domain": "symptom",
+        "effect": -0.046,
+        "this_group": "36%",
+        "rest_of_cohort": "41%"
+      },
+      {
+        "variable": "sx_cough",
+        "label": "Cough",
+        "domain": "symptom",
+        "effect": -0.045,
+        "this_group": "68%",
+        "rest_of_cohort": "72%"
+      },
+      {
+        "variable": "prior_visits_before_dx",
+        "label": "Encounters before diagnosis",
+        "domain": "care_pathway",
+        "effect": 0.035,
+        "this_group": "2.0",
+        "rest_of_cohort": "2.0"
+      },
+      {
+        "variable": "ed_as_usual_source",
+        "label": "Emergency department is usual source of care",
+        "domain": "care_pathway",
+        "effect": -0.032,
+        "this_group": "25%",
+        "rest_of_cohort": "28%"
+      },
+      {
+        "variable": "sx_myalgia",
+        "label": "Muscle pain",
+        "domain": "symptom",
+        "effect": -0.02,
+        "this_group": "51%",
+        "rest_of_cohort": "53%"
+      }
+    ]
+  },
+  {
+    "class_id": 3,
+    "n": 145,
+    "share": 0.1611,
+    "mean_posterior": 0.9289,
+    "exemplar_id": "VF00406",
+    "summary": "Distinguished by age (years) lower (25.0 vs 49.0); encounters before diagnosis lower (1.0 vs 2.0); ineffective antibacterial courses lower (0.0 vs 1.0); symptom duration at presentation (weeks) higher (13.6 vs 8.2).",
+    "distinguishing": [
+      {
+        "variable": "age",
+        "label": "Age (years)",
+        "domain": "clinical",
+        "effect": -1.985,
+        "this_group": "25.0",
+        "rest_of_cohort": "49.0"
+      },
+      {
+        "variable": "prior_visits_before_dx",
+        "label": "Encounters before diagnosis",
+        "domain": "care_pathway",
+        "effect": -0.773,
+        "this_group": "1.0",
+        "rest_of_cohort": "2.0"
+      },
+      {
+        "variable": "prior_antibiotic_courses",
+        "label": "Ineffective antibacterial courses",
+        "domain": "care_pathway",
+        "effect": -0.743,
+        "this_group": "0.0",
+        "rest_of_cohort": "1.0"
+      },
+      {
+        "variable": "symptom_duration_weeks",
+        "label": "Symptom duration at presentation (weeks)",
+        "domain": "clinical",
+        "effect": 0.483,
+        "this_group": "13.6",
+        "rest_of_cohort": "8.2"
+      },
+      {
+        "variable": "insurance",
+        "label": "Insurance",
+        "domain": "sdoh",
+        "effect": 0.434,
+        "this_group": "uninsured 60%",
+        "rest_of_cohort": "uninsured 17%"
+      },
+      {
+        "variable": "diagnostic_delay_days",
+        "label": "Days from first presentation to diagnosis",
+        "domain": "care_pathway",
+        "effect": 0.423,
+        "this_group": "67.7",
+        "rest_of_cohort": "45.4"
+      }
+    ],
+    "all_effects": {
+      "Age (years)": -1.985,
+      "Encounters before diagnosis": -0.773,
+      "Ineffective antibacterial courses": -0.743,
+      "Symptom duration at presentation (weeks)": 0.483,
+      "Insurance": 0.434,
+      "Days from first presentation to diagnosis": 0.423,
+      "Access to care": -0.326,
+      "Housing stability": 0.318,
+      "Employment": 0.307,
+      "Perceived social support": -0.203,
+      "Unintentional weight loss": -0.17,
+      "Diabetes mellitus": -0.163,
+      "Emergency department is usual source of care": 0.137,
+      "Immunocompromised": -0.13,
+      "Fatigue": -0.118,
+      "Highest education completed": -0.097,
+      "Shortness of breath": -0.096,
+      "Transportation barrier to care": 0.074,
+      "Fever": -0.061,
+      "Headache": -0.058,
+      "Muscle pain": -0.035,
+      "Night sweats": -0.034,
+      "Pleuritic chest pain": -0.033,
+      "Joint pain": -0.029,
+      "Occupational or environmental dust exposure": -0.019,
+      "Erythema nodosum": 0.017,
+      "Cough": -0.009
+    },
+    "all_rows": [
+      {
+        "variable": "age",
+        "label": "Age (years)",
+        "domain": "clinical",
+        "effect": -1.985,
+        "this_group": "25.0",
+        "rest_of_cohort": "49.0"
+      },
+      {
+        "variable": "prior_visits_before_dx",
+        "label": "Encounters before diagnosis",
+        "domain": "care_pathway",
+        "effect": -0.773,
+        "this_group": "1.0",
+        "rest_of_cohort": "2.0"
+      },
+      {
+        "variable": "prior_antibiotic_courses",
+        "label": "Ineffective antibacterial courses",
+        "domain": "care_pathway",
+        "effect": -0.743,
+        "this_group": "0.0",
+        "rest_of_cohort": "1.0"
+      },
+      {
+        "variable": "symptom_duration_weeks",
+        "label": "Symptom duration at presentation (weeks)",
+        "domain": "clinical",
+        "effect": 0.483,
+        "this_group": "13.6",
+        "rest_of_cohort": "8.2"
+      },
+      {
+        "variable": "insurance",
+        "label": "Insurance",
+        "domain": "sdoh",
+        "effect": 0.434,
+        "this_group": "uninsured 60%",
+        "rest_of_cohort": "uninsured 17%"
+      },
+      {
+        "variable": "diagnostic_delay_days",
+        "label": "Days from first presentation to diagnosis",
+        "domain": "care_pathway",
+        "effect": 0.423,
+        "this_group": "67.7",
+        "rest_of_cohort": "45.4"
+      },
+      {
+        "variable": "access_to_care",
+        "label": "Access to care",
+        "domain": "sdoh",
+        "effect": -0.326,
+        "this_group": "established_primary 4%",
+        "rest_of_cohort": "established_primary 37%"
+      },
+      {
+        "variable": "housing_stability",
+        "label": "Housing stability",
+        "domain": "sdoh",
+        "effect": 0.318,
+        "this_group": "temporary 45%",
+        "rest_of_cohort": "temporary 13%"
+      },
+      {
+        "variable": "employment_status",
+        "label": "Employment",
+        "domain": "sdoh",
+        "effect": 0.307,
+        "this_group": "student 34%",
+        "rest_of_cohort": "student 3%"
+      },
+      {
+        "variable": "social_support",
+        "label": "Perceived social support",
+        "domain": "sdoh",
+        "effect": -0.203,
+        "this_group": "strong 7%",
+        "rest_of_cohort": "strong 27%"
+      },
+      {
+        "variable": "sx_weight_loss",
+        "label": "Unintentional weight loss",
+        "domain": "symptom",
+        "effect": -0.17,
+        "this_group": "25%",
+        "rest_of_cohort": "42%"
+      },
+      {
+        "variable": "diabetes",
+        "label": "Diabetes mellitus",
+        "domain": "clinical",
+        "effect": -0.163,
+        "this_group": "7%",
+        "rest_of_cohort": "23%"
+      },
+      {
+        "variable": "ed_as_usual_source",
+        "label": "Emergency department is usual source of care",
+        "domain": "care_pathway",
+        "effect": 0.137,
+        "this_group": "39%",
+        "rest_of_cohort": "26%"
+      },
+      {
+        "variable": "immunocompromised",
+        "label": "Immunocompromised",
+        "domain": "clinical",
+        "effect": -0.13,
+        "this_group": "7%",
+        "rest_of_cohort": "20%"
+      },
+      {
+        "variable": "sx_fatigue",
+        "label": "Fatigue",
+        "domain": "symptom",
+        "effect": -0.118,
+        "this_group": "69%",
+        "rest_of_cohort": "80%"
+      },
+      {
+        "variable": "education",
+        "label": "Highest education completed",
+        "domain": "sdoh",
+        "effect": -0.097,
+        "this_group": "less_than_hs 2%",
+        "rest_of_cohort": "less_than_hs 12%"
+      },
+      {
+        "variable": "sx_dyspnea",
+        "label": "Shortness of breath",
+        "domain": "symptom",
+        "effect": -0.096,
+        "this_group": "41%",
+        "rest_of_cohort": "50%"
+      },
+      {
+        "variable": "transportation_barrier",
+        "label": "Transportation barrier to care",
+        "domain": "sdoh",
+        "effect": 0.074,
+        "this_group": "39%",
+        "rest_of_cohort": "32%"
+      },
+      {
+        "variable": "sx_fever",
+        "label": "Fever",
+        "domain": "symptom",
+        "effect": -0.061,
+        "this_group": "52%",
+        "rest_of_cohort": "58%"
+      },
+      {
+        "variable": "sx_headache",
+        "label": "Headache",
+        "domain": "symptom",
+        "effect": -0.058,
+        "this_group": "34%",
+        "rest_of_cohort": "39%"
+      },
+      {
+        "variable": "sx_myalgia",
+        "label": "Muscle pain",
+        "domain": "symptom",
+        "effect": -0.035,
+        "this_group": "50%",
+        "rest_of_cohort": "53%"
+      },
+      {
+        "variable": "sx_night_sweats",
+        "label": "Night sweats",
+        "domain": "symptom",
+        "effect": -0.034,
+        "this_group": "47%",
+        "rest_of_cohort": "50%"
+      },
+      {
+        "variable": "sx_chest_pain",
+        "label": "Pleuritic chest pain",
+        "domain": "symptom",
+        "effect": -0.033,
+        "this_group": "38%",
+        "rest_of_cohort": "42%"
+      },
+      {
+        "variable": "sx_arthralgia",
+        "label": "Joint pain",
+        "domain": "symptom",
+        "effect": -0.029,
+        "this_group": "38%",
+        "rest_of_cohort": "41%"
+      },
+      {
+        "variable": "occupational_dust_exposure",
+        "label": "Occupational or environmental dust exposure",
+        "domain": "sdoh",
+        "effect": -0.019,
+        "this_group": "35%",
+        "rest_of_cohort": "37%"
+      },
+      {
+        "variable": "sx_erythema_nodosum",
+        "label": "Erythema nodosum",
+        "domain": "symptom",
+        "effect": 0.017,
+        "this_group": "15%",
+        "rest_of_cohort": "13%"
+      },
+      {
+        "variable": "sx_cough",
+        "label": "Cough",
+        "domain": "symptom",
+        "effect": -0.009,
+        "this_group": "71%",
+        "rest_of_cohort": "72%"
+      }
+    ]
+  },
+  {
+    "class_id": 4,
+    "n": 132,
+    "share": 0.1467,
+    "mean_posterior": 0.9332,
+    "exemplar_id": "VF00435",
+    "summary": "Distinguished by age (years) higher (57.3 vs 42.2); encounters before diagnosis higher (4.0 vs 2.0); immunocompromised higher (77% vs 7%); night sweats higher (76% vs 45%).",
+    "distinguishing": [
+      {
+        "variable": "age",
+        "label": "Age (years)",
+        "domain": "clinical",
+        "effect": 0.89,
+        "this_group": "57.3",
+        "rest_of_cohort": "42.2"
+      },
+      {
+        "variable": "prior_visits_before_dx",
+        "label": "Encounters before diagnosis",
+        "domain": "care_pathway",
+        "effect": 0.841,
+        "this_group": "4.0",
+        "rest_of_cohort": "2.0"
+      },
+      {
+        "variable": "immunocompromised",
+        "label": "Immunocompromised",
+        "domain": "clinical",
+        "effect": 0.702,
+        "this_group": "77%",
+        "rest_of_cohort": "7%"
+      },
+      {
+        "variable": "sx_night_sweats",
+        "label": "Night sweats",
+        "domain": "symptom",
+        "effect": 0.307,
+        "this_group": "76%",
+        "rest_of_cohort": "45%"
+      },
+      {
+        "variable": "access_to_care",
+        "label": "Access to care",
+        "domain": "sdoh",
+        "effect": -0.279,
+        "this_group": "emergency_only 4%",
+        "rest_of_cohort": "emergency_only 32%"
+      },
+      {
+        "variable": "prior_antibiotic_courses",
+        "label": "Ineffective antibacterial courses",
+        "domain": "care_pathway",
+        "effect": 0.277,
+        "this_group": "2.0",
+        "rest_of_cohort": "1.0"
+      }
+    ],
+    "all_effects": {
+      "Age (years)": 0.89,
+      "Encounters before diagnosis": 0.841,
+      "Immunocompromised": 0.702,
+      "Night sweats": 0.307,
+      "Access to care": -0.279,
+      "Ineffective antibacterial courses": 0.277,
+      "Fever": 0.273,
+      "Diabetes mellitus": 0.273,
+      "Unintentional weight loss": 0.266,
+      "Shortness of breath": 0.259,
+      "Joint pain": 0.231,
+      "Insurance": 0.229,
+      "Muscle pain": 0.224,
+      "Employment": -0.219,
+      "Headache": 0.207,
+      "Days from first presentation to diagnosis": -0.205,
+      "Cough": 0.177,
+      "Housing stability": -0.177,
+      "Fatigue": 0.151,
+      "Highest education completed": 0.151,
+      "Occupational or environmental dust exposure": -0.142,
+      "Symptom duration at presentation (weeks)": 0.12,
+      "Perceived social support": 0.101,
+      "Emergency department is usual source of care": -0.099,
+      "Erythema nodosum": -0.087,
+      "Transportation barrier to care": -0.087,
+      "Pleuritic chest pain": 0.067
+    },
+    "all_rows": [
+      {
+        "variable": "age",
+        "label": "Age (years)",
+        "domain": "clinical",
+        "effect": 0.89,
+        "this_group": "57.3",
+        "rest_of_cohort": "42.2"
+      },
+      {
+        "variable": "prior_visits_before_dx",
+        "label": "Encounters before diagnosis",
+        "domain": "care_pathway",
+        "effect": 0.841,
+        "this_group": "4.0",
+        "rest_of_cohort": "2.0"
+      },
+      {
+        "variable": "immunocompromised",
+        "label": "Immunocompromised",
+        "domain": "clinical",
+        "effect": 0.702,
+        "this_group": "77%",
+        "rest_of_cohort": "7%"
+      },
+      {
+        "variable": "sx_night_sweats",
+        "label": "Night sweats",
+        "domain": "symptom",
+        "effect": 0.307,
+        "this_group": "76%",
+        "rest_of_cohort": "45%"
+      },
+      {
+        "variable": "access_to_care",
+        "label": "Access to care",
+        "domain": "sdoh",
+        "effect": -0.279,
+        "this_group": "emergency_only 4%",
+        "rest_of_cohort": "emergency_only 32%"
+      },
+      {
+        "variable": "prior_antibiotic_courses",
+        "label": "Ineffective antibacterial courses",
+        "domain": "care_pathway",
+        "effect": 0.277,
+        "this_group": "2.0",
+        "rest_of_cohort": "1.0"
+      },
+      {
+        "variable": "sx_fever",
+        "label": "Fever",
+        "domain": "symptom",
+        "effect": 0.273,
+        "this_group": "80%",
+        "rest_of_cohort": "53%"
+      },
+      {
+        "variable": "diabetes",
+        "label": "Diabetes mellitus",
+        "domain": "clinical",
+        "effect": 0.273,
+        "this_group": "44%",
+        "rest_of_cohort": "17%"
+      },
+      {
+        "variable": "sx_weight_loss",
+        "label": "Unintentional weight loss",
+        "domain": "symptom",
+        "effect": 0.266,
+        "this_group": "62%",
+        "rest_of_cohort": "36%"
+      },
+      {
+        "variable": "sx_dyspnea",
+        "label": "Shortness of breath",
+        "domain": "symptom",
+        "effect": 0.259,
+        "this_group": "71%",
+        "rest_of_cohort": "45%"
+      },
+      {
+        "variable": "sx_arthralgia",
+        "label": "Joint pain",
+        "domain": "symptom",
+        "effect": 0.231,
+        "this_group": "60%",
+        "rest_of_cohort": "37%"
+      },
+      {
+        "variable": "insurance",
+        "label": "Insurance",
+        "domain": "sdoh",
+        "effect": 0.229,
+        "this_group": "medicare 45%",
+        "rest_of_cohort": "medicare 22%"
+      },
+      {
+        "variable": "sx_myalgia",
+        "label": "Muscle pain",
+        "domain": "symptom",
+        "effect": 0.224,
+        "this_group": "72%",
+        "rest_of_cohort": "49%"
+      },
+      {
+        "variable": "employment_status",
+        "label": "Employment",
+        "domain": "sdoh",
+        "effect": -0.219,
+        "this_group": "outdoor_manual 2%",
+        "rest_of_cohort": "outdoor_manual 24%"
+      },
+      {
+        "variable": "sx_headache",
+        "label": "Headache",
+        "domain": "symptom",
+        "effect": 0.207,
+        "this_group": "56%",
+        "rest_of_cohort": "35%"
+      },
+      {
+        "variable": "diagnostic_delay_days",
+        "label": "Days from first presentation to diagnosis",
+        "domain": "care_pathway",
+        "effect": -0.205,
+        "this_group": "49.3",
+        "rest_of_cohort": "49.5"
+      },
+      {
+        "variable": "sx_cough",
+        "label": "Cough",
+        "domain": "symptom",
+        "effect": 0.177,
+        "this_group": "87%",
+        "rest_of_cohort": "69%"
+      },
+      {
+        "variable": "housing_stability",
+        "label": "Housing stability",
+        "domain": "sdoh",
+        "effect": -0.177,
+        "this_group": "temporary 3%",
+        "rest_of_cohort": "temporary 21%"
+      },
+      {
+        "variable": "sx_fatigue",
+        "label": "Fatigue",
+        "domain": "symptom",
+        "effect": 0.151,
+        "this_group": "91%",
+        "rest_of_cohort": "76%"
+      },
+      {
+        "variable": "education",
+        "label": "Highest education completed",
+        "domain": "sdoh",
+        "effect": 0.151,
+        "this_group": "some_college 38%",
+        "rest_of_cohort": "some_college 23%"
+      },
+      {
+        "variable": "occupational_dust_exposure",
+        "label": "Occupational or environmental dust exposure",
+        "domain": "sdoh",
+        "effect": -0.142,
+        "this_group": "24%",
+        "rest_of_cohort": "38%"
+      },
+      {
+        "variable": "symptom_duration_weeks",
+        "label": "Symptom duration at presentation (weeks)",
+        "domain": "clinical",
+        "effect": 0.12,
+        "this_group": "10.3",
+        "rest_of_cohort": "8.6"
+      },
+      {
+        "variable": "social_support",
+        "label": "Perceived social support",
+        "domain": "sdoh",
+        "effect": 0.101,
+        "this_group": "moderate 34%",
+        "rest_of_cohort": "moderate 24%"
+      },
+      {
+        "variable": "ed_as_usual_source",
+        "label": "Emergency department is usual source of care",
+        "domain": "care_pathway",
+        "effect": -0.099,
+        "this_group": "19%",
+        "rest_of_cohort": "29%"
+      },
+      {
+        "variable": "sx_erythema_nodosum",
+        "label": "Erythema nodosum",
+        "domain": "symptom",
+        "effect": -0.087,
+        "this_group": "6%",
+        "rest_of_cohort": "15%"
+      },
+      {
+        "variable": "transportation_barrier",
+        "label": "Transportation barrier to care",
+        "domain": "sdoh",
+        "effect": -0.087,
+        "this_group": "26%",
+        "rest_of_cohort": "34%"
+      },
+      {
+        "variable": "sx_chest_pain",
+        "label": "Pleuritic chest pain",
+        "domain": "symptom",
+        "effect": 0.067,
+        "this_group": "47%",
+        "rest_of_cohort": "40%"
+      }
+    ]
+  }
+]

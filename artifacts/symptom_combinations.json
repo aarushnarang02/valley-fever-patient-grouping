@@ -1,0 +1,369 @@
+{
+  "syndrome_sweep": [
+    {
+      "syndrome_strength": 0.0,
+      "ari_symptoms_only": 0.0639,
+      "ari_all_variables": 0.8297,
+      "mean_triad_discrimination": 1.64
+    },
+    {
+      "syndrome_strength": 0.2,
+      "ari_symptoms_only": 0.076,
+      "ari_all_variables": 0.8268,
+      "mean_triad_discrimination": 2.38
+    },
+    {
+      "syndrome_strength": 0.4,
+      "ari_symptoms_only": 0.1073,
+      "ari_all_variables": 0.854,
+      "mean_triad_discrimination": 3.33
+    },
+    {
+      "syndrome_strength": 0.6,
+      "ari_symptoms_only": 0.1265,
+      "ari_all_variables": 0.8605,
+      "mean_triad_discrimination": 3.6
+    },
+    {
+      "syndrome_strength": 0.8,
+      "ari_symptoms_only": 0.1467,
+      "ari_all_variables": 0.8873,
+      "mean_triad_discrimination": 4.11
+    }
+  ],
+  "planted_syndromes": {
+    "occupational_exposure_underserved": {
+      "symptoms": [
+        "sx_cough",
+        "sx_chest_pain",
+        "sx_fever"
+      ],
+      "label": "Pneumonia-mimicking pulmonary presentation"
+    },
+    "early_detected_insured": {
+      "symptoms": [
+        "sx_fatigue",
+        "sx_cough"
+      ],
+      "label": "Mild self-limited presentation"
+    },
+    "immunocompromised_complex": {
+      "symptoms": [
+        "sx_night_sweats",
+        "sx_weight_loss",
+        "sx_dyspnea"
+      ],
+      "label": "Disseminated / constitutional presentation"
+    },
+    "isolated_older_adult": {
+      "symptoms": [
+        "sx_fatigue",
+        "sx_dyspnea",
+        "sx_weight_loss"
+      ],
+      "label": "Indolent chronic pulmonary presentation"
+    },
+    "transient_young_underutilizer": {
+      "symptoms": [
+        "sx_erythema_nodosum",
+        "sx_arthralgia",
+        "sx_fever"
+      ],
+      "label": "Desert rheumatism (classic primary triad)"
+    }
+  },
+  "combination_strength_used": 0.6,
+  "discriminating_by_group": {
+    "0": [
+      {
+        "label": "fatigue + erythema nodosum",
+        "symptoms": [
+          "sx_fatigue",
+          "sx_erythema_nodosum"
+        ],
+        "n_in_group": 37,
+        "prevalence_in_group": 0.1568,
+        "prevalence_elsewhere": 0.1024,
+        "ratio": 1.53
+      },
+      {
+        "label": "headache + erythema nodosum",
+        "symptoms": [
+          "sx_headache",
+          "sx_erythema_nodosum"
+        ],
+        "n_in_group": 22,
+        "prevalence_in_group": 0.0932,
+        "prevalence_elsewhere": 0.0648,
+        "ratio": 1.44
+      },
+      {
+        "label": "fatigue + cough + erythema nodosum",
+        "symptoms": [
+          "sx_fatigue",
+          "sx_cough",
+          "sx_erythema_nodosum"
+        ],
+        "n_in_group": 25,
+        "prevalence_in_group": 0.1059,
+        "prevalence_elsewhere": 0.0753,
+        "ratio": 1.41
+      }
+    ],
+    "1": [
+      {
+        "label": "cough + fever + pleuritic chest pain",
+        "symptoms": [
+          "sx_cough",
+          "sx_fever",
+          "sx_chest_pain"
+        ],
+        "n_in_group": 92,
+        "prevalence_in_group": 0.4035,
+        "prevalence_elsewhere": 0.1726,
+        "ratio": 2.34
+      },
+      {
+        "label": "night sweats + pleuritic chest pain + muscle pain",
+        "symptoms": [
+          "sx_night_sweats",
+          "sx_chest_pain",
+          "sx_myalgia"
+        ],
+        "n_in_group": 49,
+        "prevalence_in_group": 0.2149,
+        "prevalence_elsewhere": 0.0997,
+        "ratio": 2.16
+      },
+      {
+        "label": "cough + pleuritic chest pain",
+        "symptoms": [
+          "sx_cough",
+          "sx_chest_pain"
+        ],
+        "n_in_group": 122,
+        "prevalence_in_group": 0.5351,
+        "prevalence_elsewhere": 0.2515,
+        "ratio": 2.13
+      }
+    ],
+    "2": [
+      {
+        "label": "fatigue + shortness of breath + unintentional weight loss",
+        "symptoms": [
+          "sx_fatigue",
+          "sx_dyspnea",
+          "sx_weight_loss"
+        ],
+        "n_in_group": 63,
+        "prevalence_in_group": 0.3772,
+        "prevalence_elsewhere": 0.1869,
+        "ratio": 2.02
+      },
+      {
+        "label": "shortness of breath + unintentional weight loss",
+        "symptoms": [
+          "sx_dyspnea",
+          "sx_weight_loss"
+        ],
+        "n_in_group": 73,
+        "prevalence_in_group": 0.4371,
+        "prevalence_elsewhere": 0.2347,
+        "ratio": 1.86
+      },
+      {
+        "label": "fatigue + shortness of breath",
+        "symptoms": [
+          "sx_fatigue",
+          "sx_dyspnea"
+        ],
+        "n_in_group": 97,
+        "prevalence_in_group": 0.5808,
+        "prevalence_elsewhere": 0.3561,
+        "ratio": 1.63
+      }
+    ],
+    "3": [
+      {
+        "label": "fever + joint pain + erythema nodosum",
+        "symptoms": [
+          "sx_fever",
+          "sx_arthralgia",
+          "sx_erythema_nodosum"
+        ],
+        "n_in_group": 36,
+        "prevalence_in_group": 0.259,
+        "prevalence_elsewhere": 0.0329,
+        "ratio": 7.88
+      },
+      {
+        "label": "muscle pain + joint pain + erythema nodosum",
+        "symptoms": [
+          "sx_myalgia",
+          "sx_arthralgia",
+          "sx_erythema_nodosum"
+        ],
+        "n_in_group": 23,
+        "prevalence_in_group": 0.1655,
+        "prevalence_elsewhere": 0.0237,
+        "ratio": 7.0
+      },
+      {
+        "label": "cough + joint pain + erythema nodosum",
+        "symptoms": [
+          "sx_cough",
+          "sx_arthralgia",
+          "sx_erythema_nodosum"
+        ],
+        "n_in_group": 30,
+        "prevalence_in_group": 0.2158,
+        "prevalence_elsewhere": 0.0315,
+        "ratio": 6.84
+      }
+    ],
+    "4": [
+      {
+        "label": "night sweats + headache + unintentional weight loss",
+        "symptoms": [
+          "sx_night_sweats",
+          "sx_headache",
+          "sx_weight_loss"
+        ],
+        "n_in_group": 46,
+        "prevalence_in_group": 0.3538,
+        "prevalence_elsewhere": 0.0558,
+        "ratio": 6.34
+      },
+      {
+        "label": "headache + muscle pain + unintentional weight loss",
+        "symptoms": [
+          "sx_headache",
+          "sx_myalgia",
+          "sx_weight_loss"
+        ],
+        "n_in_group": 44,
+        "prevalence_in_group": 0.3385,
+        "prevalence_elsewhere": 0.0545,
+        "ratio": 6.21
+      },
+      {
+        "label": "night sweats + shortness of breath + unintentional weight loss",
+        "symptoms": [
+          "sx_night_sweats",
+          "sx_dyspnea",
+          "sx_weight_loss"
+        ],
+        "n_in_group": 76,
+        "prevalence_in_group": 0.5846,
+        "prevalence_elsewhere": 0.0974,
+        "ratio": 6.0
+      }
+    ]
+  },
+  "latest_diagnosed_combinations": [
+    {
+      "symptoms": [
+        "sx_chest_pain",
+        "sx_arthralgia",
+        "sx_erythema_nodosum"
+      ],
+      "label": "pleuritic chest pain + joint pain + erythema nodosum",
+      "n": 36,
+      "prevalence": 0.0564,
+      "lift": 1.722,
+      "median_delay_days": 67.3,
+      "delay_vs_cohort_days": 17.9
+    },
+    {
+      "symptoms": [
+        "sx_chest_pain",
+        "sx_arthralgia",
+        "sx_weight_loss"
+      ],
+      "label": "pleuritic chest pain + joint pain + unintentional weight loss",
+      "n": 78,
+      "prevalence": 0.1193,
+      "lift": 1.424,
+      "median_delay_days": 65.6,
+      "delay_vs_cohort_days": 16.2
+    },
+    {
+      "symptoms": [
+        "sx_myalgia",
+        "sx_arthralgia",
+        "sx_weight_loss"
+      ],
+      "label": "muscle pain + joint pain + unintentional weight loss",
+      "n": 94,
+      "prevalence": 0.1457,
+      "lift": 1.473,
+      "median_delay_days": 65.5,
+      "delay_vs_cohort_days": 16.1
+    },
+    {
+      "symptoms": [
+        "sx_night_sweats",
+        "sx_arthralgia",
+        "sx_weight_loss"
+      ],
+      "label": "night sweats + joint pain + unintentional weight loss",
+      "n": 98,
+      "prevalence": 0.1485,
+      "lift": 1.52,
+      "median_delay_days": 64.4,
+      "delay_vs_cohort_days": 15.1
+    },
+    {
+      "symptoms": [
+        "sx_cough",
+        "sx_arthralgia",
+        "sx_weight_loss"
+      ],
+      "label": "cough + joint pain + unintentional weight loss",
+      "n": 126,
+      "prevalence": 0.1921,
+      "lift": 1.255,
+      "median_delay_days": 64.4,
+      "delay_vs_cohort_days": 15.0
+    },
+    {
+      "symptoms": [
+        "sx_night_sweats",
+        "sx_chest_pain",
+        "sx_arthralgia"
+      ],
+      "label": "night sweats + pleuritic chest pain + joint pain",
+      "n": 89,
+      "prevalence": 0.1351,
+      "lift": 1.427,
+      "median_delay_days": 64.0,
+      "delay_vs_cohort_days": 14.6
+    },
+    {
+      "symptoms": [
+        "sx_night_sweats",
+        "sx_chest_pain",
+        "sx_erythema_nodosum"
+      ],
+      "label": "night sweats + pleuritic chest pain + erythema nodosum",
+      "n": 32,
+      "prevalence": 0.0488,
+      "lift": 1.268,
+      "median_delay_days": 63.8,
+      "delay_vs_cohort_days": 14.4
+    },
+    {
+      "symptoms": [
+        "sx_dyspnea",
+        "sx_arthralgia",
+        "sx_weight_loss"
+      ],
+      "label": "shortness of breath + joint pain + unintentional weight loss",
+      "n": 115,
+      "prevalence": 0.1729,
+      "lift": 1.636,
+      "median_delay_days": 63.8,
+      "delay_vs_cohort_days": 14.4
+    }
+  ]
+}
